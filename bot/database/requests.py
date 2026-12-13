@@ -3,7 +3,7 @@ from sqlalchemy import text
 from sqlalchemy.ext.asyncio import async_sessionmaker, AsyncSession
 from sqlalchemy.sql import Executable
 
-from database.engine import async_session
+from bot.database.engine import async_session
 
 
 class DatabaseRequests:
