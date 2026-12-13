@@ -1,11 +1,11 @@
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.enums import ButtonStyle
 
-from bot.assets.texts import all_texts
+from bot.assets.keyboard import keyboard_texts
 
 
 def get_start(lang: str) -> InlineKeyboardMarkup:
-    texts = all_texts.get(lang=lang).keyboards.start
+    texts = keyboard_texts.get(lang=lang).start
     keyboard = [
         [
             InlineKeyboardButton(text=texts.btn1, callback_data="btn1"),
